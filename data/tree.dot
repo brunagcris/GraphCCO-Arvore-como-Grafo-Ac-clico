@@ -1,0 +1,14 @@
+graph G {
+node [shape=circle, fixedsize=true, width=0.1];
+0 [label="0", pos="0,0", width=0.112307] ;
+1 [label="1", pos="0.0321397,0.0345315", width=0.0746801] ;
+2 [label="2", pos="0.00460621,-0.00884204", width=0.0746801] ;
+3 [label="3", pos="0.0351062,-0.0098867", width=0.0746801] ;
+4 [label="4", pos="0.0301554,-0.0156673", width=0.0592736] ;
+5 [label="5", pos="0.0171897,0.0252847", width=0.0592736] ;
+0 -- 1 [penwidth=4.7174] ;
+0 -- 2 [penwidth=0.996989] ;
+2 -- 3 [penwidth=3.05179] ;
+3 -- 4 [penwidth=0.761093] ;
+1 -- 5 [penwidth=1.75786] ;
+}
