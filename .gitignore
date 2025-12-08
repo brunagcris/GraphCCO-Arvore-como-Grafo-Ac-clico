@@ -1,0 +1,22 @@
+# Arquivos de tutorial/explicação (não comitar)
+GUIA_RAPIDO.md
+README_DETALHADO.md
+src/main_COMENTADO.cpp
+
+# Binários compilados
+bin/
+*.exe
+*.o
+*.obj
+
+# Arquivos de dados gerados
+data/
+
+# Arquivos temporários
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Visual Studio Code
+.vscode/

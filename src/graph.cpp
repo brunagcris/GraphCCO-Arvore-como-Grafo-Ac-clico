@@ -38,6 +38,7 @@ void Graph::add_edge(int u,int v){
 }
 
 const std::vector<Node>& Graph::nodes() const { return m_nodes; }
+const std::vector<Edge>& Graph::edges() const { return m_edges; }
 const std::vector<std::vector<int>>& Graph::adj() const { return m_adj; }
 
 std::vector<int> Graph::bfs(int start) const{

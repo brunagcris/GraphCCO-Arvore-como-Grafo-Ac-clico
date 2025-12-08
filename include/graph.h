@@ -24,6 +24,7 @@ public:
     int add_node(double x,double y,double radius=0.0,double flow=0.0);
     void add_edge(int u,int v);
     const std::vector<Node>& nodes() const;
+    const std::vector<Edge>& edges() const;
     const std::vector<std::vector<int>>& adj() const;
 
     // algorithms
